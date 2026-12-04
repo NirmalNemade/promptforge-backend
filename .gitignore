@@ -1,0 +1,35 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+
+# Local runtime data
+/local/data/
+/local/logs/
+/local/preview-workspaces/
+
+# Dependency directories and build output
+node_modules/
+target/
+dist/
+build/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+*.war
+*.ear
+
+# Editor and operating system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo

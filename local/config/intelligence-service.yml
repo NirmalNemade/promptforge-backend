@@ -1,0 +1,24 @@
+server:
+  port: 9030
+  servlet.context-path: /intelligence
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:9010/lovable-intelligence-db
+    username: user
+    password: password
+    driver-class-name: org.postgresql.Driver
+
+  ai:
+    model.chat: openai
+    openai:
+      # OpenAI-compatible API — works with Ollama, Groq, OpenRouter, etc.
+      api-key: ${AI_API_KEY:ollama}
+      # base-url must NOT include /v1 — Spring AI appends /v1/chat/completions
+      # Groq: https://api.groq.com/openai | Ollama: http://localhost:11434
+      base-url: ${AI_BASE_URL:http://localhost:11434}
+      chat:
+        options:
+          model: ${AI_MODEL:qwen2.5-coder:7b}
+          temperature: 0.2
+          max-tokens: 16384

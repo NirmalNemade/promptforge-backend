@@ -1,0 +1,17 @@
+server:
+  port: 9050
+  servlet.context-path: /account
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:9010/lovable-account-db
+    username: user
+    password: password
+    driver-class-name: org.postgresql.Driver
+
+# Stripe is only for paid checkout — dummy values are fine for local dev
+stripe:
+  api:
+    secret: ${STRIPE_API_KEY:sk_test_local_dev_not_used}
+  webhook:
+    secret: ${STRIPE_WEBHOOK_SECRET:whsec_local_dev_not_used}
