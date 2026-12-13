@@ -59,7 +59,3 @@ Service logs are written to `local/logs/`. Stop the backend and proxy with Ctrl+
 ## Deployment files
 
 The `k8s/` directory contains Kubernetes resources and the preview proxy. The existing workflows under `.github/workflows/` target the `master` branch and their configured deployment environment. This repository uses `main`. Review those triggers, image destinations, and cluster settings before enabling deployment to your own infrastructure.
-
-## Project background
-
-Nirmal Nemade develops PromptForge. The backend began with [distributed-lovable](https://github.com/Anuj-Kumar-Sharma/distributed-lovable) as its initial reference.
